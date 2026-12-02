@@ -1,0 +1,16 @@
+# Виртуальное окружение и кэш Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Служебные файлы PyCharm и Jupyter
+.idea/
+.ipynb_checkpoints/
+
+# Архивы, базы данных и временные HTML-выводы
+*.zip
+*.sqlite
+*.db
+result*.html
+desktop.ini
